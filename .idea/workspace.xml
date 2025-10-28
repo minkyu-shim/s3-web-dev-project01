@@ -7,6 +7,7 @@
     <list default="true" id="e520fdb3-8c0d-4f19-871c-2c0d008bf250" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/../index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../project01/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/../project01/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,6 +25,7 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="SYNC" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
@@ -78,7 +80,7 @@
       <updated>1761495417009</updated>
       <workItem from="1761495418569" duration="4452000" />
       <workItem from="1761570176320" duration="5489000" />
-      <workItem from="1761581448723" duration="4972000" />
+      <workItem from="1761581448723" duration="7564000" />
     </task>
     <servers />
   </component>
